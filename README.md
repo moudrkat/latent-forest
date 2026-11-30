@@ -1,6 +1,6 @@
 # The latent life of a magical forest
 
-I couldn't finish this painting. My kids could. Now it has a fox, a bat, a snake
+I couldn't finish this painting. My kids could. Now it has a fox, a bat, a butterfly, a snake
 of uncertain intentions and about a hundred and thirty pompoms.
 
 Then a 5-billion-parameter transformer on a gaming GPU made it move,
