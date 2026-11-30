@@ -19,7 +19,7 @@ $v$ the model's estimate of noise minus clip — so $\hat x_0$ is its guess of t
 
 Every claim, its number and its small print: [CLAIMS.md](CLAIMS.md).
 
-**Five foxes from one painting** — drag one slider through the 40 steps: [moudrkat.github.io/latent-forest](https://moudrkat.github.io/latent-forest/)
+**Three foxes from one painting** — drag one slider through the 40 steps: [moudrkat.github.io/latent-forest](https://moudrkat.github.io/latent-forest/)
 
 <details><summary>What is in here</summary>
 
