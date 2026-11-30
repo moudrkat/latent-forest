@@ -28,7 +28,7 @@ while True:
     F.append(f)
 N = len(F); VH, VW = F[0].shape[:2]; PW = VH                    # square panel
 lo, hi = Y.reshape(-1, 2).min(0), Y.reshape(-1, 2).max(0); pad = 0.08 * (hi - lo)
-TOP, PH = 195, 375
+TOP, PH = 200, 540
 def px(p): q = (p - lo + pad) / (hi - lo + 2 * pad); return (int(30 + q[0] * (PW - 61)), int(TOP + (1 - q[1]) * (PH - 1)))
 # --- palette and ground taken from the painting itself ---
 paint = cv2.resize(cv2.imread("../les-final.jpg"), (VW, VH), interpolation=cv2.INTER_AREA)
@@ -67,24 +67,15 @@ im = Image.fromarray(base[..., ::-1]); dr = ImageDraw.Draw(im)
 Fd = "/usr/share/fonts/truetype/dejavu/"
 eq = ImageFont.truetype(Fd + "DejaVuSerif.ttf", 30); sm = ImageFont.truetype(Fd + "DejaVuSans.ttf", 17)
 ink = (45, 38, 34)
-dr.text((PW // 2, 28), "x̂₀ = xₜ − σ·v  ≈  E[ video | xₜ, painting, prompt ]", font=ImageFont.truetype(Fd + "DejaVuSerif.ttf", 25), fill=ink, anchor="mm")
+dr.text((PW // 2, 32), "x̂₀ = xₜ − σ·v", font=ImageFont.truetype(Fd + "DejaVuSerif.ttf", 32), fill=ink, anchor="mm")
 lg = ImageFont.truetype(Fd + "DejaVuSans.ttf", 15); lgb = ImageFont.truetype(Fd + "DejaVuSerif.ttf", 16)
-LEG = [("xₜ", "what the model sees at step t: the video, buried in noise"),
+LEG = [("xₜ", "what the model sees at step t: the clip, buried in noise"),
        ("σ", "how much noise is left, 1 → 0"),
-       ("v", "the direction the model says the noise lies in"),
-       ("x̂₀", "remove all of it at once: its guess of the finished video"),
-       ("≈ E", "that guess is (roughly) the average of every video still possible")]
+       ("v", "the model's estimate of noise minus clip"),
+       ("x̂₀", "so this is its guess of the finished clip")]
 for i, (sym, txt) in enumerate(LEG):
-    y = 58 + i * 21; dr.text((70, y), sym, font=lgb, fill=ink, anchor="lm"); dr.text((110, y), txt, font=lg, fill=ink, anchor="lm")
-dr.text((PW // 2, 172), "each curve: that guess at one step, 1 → 40 (animals' region)", font=sm, fill=ink, anchor="mm")
-x0, x1, y0, y1 = 60, PW - 40, 615, 715
-dr.text((PW // 2, 590), "how far apart two almost identical runs are", font=sm, fill=ink, anchor="mm")
-dr.line([(x0, y1), (x1, y1)], fill=(110, 100, 95), width=1)
-pts = [(x0 + (x1 - x0) * s_ / (S - 1), y1 - (y1 - y0) * min(g, 1.05) / 1.05) for s_, g in enumerate(gap)]
-dr.line(pts, fill=ink, width=3, joint="curve")
-sx = pts[9][0]; dr.line([(sx, y0 - 2), (sx, y1)], fill=(245, 215, 60), width=3)
-dr.text((x0, y1 + 8), "step 1", font=sm, fill=ink); dr.text((x1, y1 + 8), "step 40", font=sm, fill=ink, anchor="ra")
-dr.text((sx + 12, y1 - 32), "← the two runs part here (step 10)", font=sm, fill=ink, anchor="lm")
+    y = 66 + i * 22; dr.text((70, y), sym, font=lgb, fill=ink, anchor="lm"); dr.text((110, y), txt, font=lg, fill=ink, anchor="lm")
+dr.text((PW // 2, 168), "each curve: that guess at one step, 1 → 40 (animals' region)", font=sm, fill=ink, anchor="mm")
 base = np.array(im)[..., ::-1].copy()
 seq = list(range(N)) + list(range(N - 2, 0, -1))           # ping-pong, as in the final video
 ff = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{VW + PW}x{VH}",
