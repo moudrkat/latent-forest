@@ -15,9 +15,9 @@ body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 Inter, sy
 main { max-width:1760px; margin:0 auto; padding:40px 16px 64px; }
 h1 { font:600 clamp(28px,5vw,44px)/1.1 Fraunces, Georgia, serif; margin:0 0 10px; }
 .lede { color:var(--soft); max-width:46em; margin:0 0 28px; }
-.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; }
 figure { margin:0; }
-canvas { width:100%; aspect-ratio:336/160; display:block; border-radius:6px; background:#0002; }
+canvas { width:100%; aspect-ratio:344/304; display:block; border-radius:6px; background:#0002; }
 figcaption { font-size:13px; color:var(--soft); margin-top:4px; }
 .ctrl { margin:28px 0 8px; display:flex; align-items:center; gap:16px; flex-wrap:wrap; }
 input[type=range] { flex:1; min-width:220px; accent-color:var(--fox); height:28px; }
@@ -54,7 +54,7 @@ a { color:var(--fox); }
 <script>
 const RUNS = [["ref","resized directly"],["via800","resized via 800×600"],["shift1px","shifted one pixel"],["noise1","±1/255 noise"],["jpeg92","saved as JPEG"]];
 const STEPS = [1,2,4,6,7,8,9,10,11,12,13,14,16,18,20,24,28,32,36,40];
-const NF = 12, CW = 336, CH = 160, FPS = 8;
+const NF = 12, CW = 344, CH = 304, FPS = 8;
 const grid = document.getElementById("grid"), cvs = [];
 for (const [id, label] of RUNS) {
   const f = document.createElement("figure"), c = document.createElement("canvas"), cap = document.createElement("figcaption");

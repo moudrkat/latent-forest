@@ -6,13 +6,13 @@ vae = AutoencoderKLWan.from_pretrained(M, subfolder="vae", torch_dtype=torch.flo
 mean = torch.tensor(vae.config.latents_mean).view(1, -1, 1, 1, 1).cuda(); std = torch.tensor(vae.config.latents_std).view(1, -1, 1, 1, 1).cuda()
 RUNS = ["ref", "via800", "shift1px", "noise1", "jpeg92"]
 STEPS = [1, 2, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 18, 20, 24, 28, 32, 36, 40]
-FR = list(range(0, 49, 4))                       # 13 frames per loop
-CW, CH = 336, 160; Y0, Y1, X0, X1 = 200, 400, 110, 530   # animals strip of the 640x480 frame
-os.makedirs("page/sprites", exist_ok=True)
+FR = list(range(4, 49, 4))                       # 12 frames per loop (frame 0 is the painting, not predicted)
+CW, CH = 344, 304; Y0, Y1, X0, X1 = 40, 420, 160, 590    # whole fox + brown animal, 640x480 frame
+os.makedirs("page/sprites2", exist_ok=True)
 for r in RUNS:
     X = torch.load(f"futures/{r}@40.pt")["x0"]; final = X[-1]
     for s in STEPS:
-        out = f"page/sprites/{r}-{s:02d}.jpg"
+        out = f"page/sprites2/{r}-{s:02d}.jpg"
         if os.path.exists(out): continue
         t0 = time.time()
         z = X[s - 1].unsqueeze(0).to("cuda", torch.float32).clone(); z[:, :, 0] = final[:, 0].to("cuda", torch.float32)
