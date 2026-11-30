@@ -8,17 +8,14 @@ and I watched how.
 
 ![the forest and its path through latent space](geometry/fan-final-frame.png)
 
-**Each curve is the video the model predicts at one of its 40 steps.**
-Early on it predicts, roughly, the average of every video still possible — and the
-average of all the ways a fox could run is a fox that stays put. That's the
-tangle in the middle. Step by step the average sharpens and the path unfolds.
+**Each curve is the clip (the fox's part of it) as the model guesses it at one of its 40 steps.**
+This model doesn't draw frame after frame: all five seconds are one block of noise, cleaned up 40 times.
+The first guesses barely move. Then the fox's path unfolds.
 
-Two runs whose inputs differ by an invisible resampling of the photo stay close
-until step 8 and part by step 10, while the video is still 95 % noise.
-They never come back together. Physicists have a name for a moment like this:
-spontaneous symmetry breaking.
+$$\hat x_0 = x_t - \sigma v$$
 
-$$\hat x_0 = x_t - \sigma v \;\approx\; \mathbb{E}[\,\text{video} \mid x_t,\ \text{painting},\ \text{prompt}\,]$$
+$x_t$ is what the model sees at step $t$ (the clip, buried in noise), $\sigma$ how much noise is left,
+$v$ the model's estimate of noise minus clip — so $\hat x_0$ is its guess of the finished clip.
 
 Every claim, its number and its small print: [CLAIMS.md](CLAIMS.md).
 
@@ -29,7 +26,7 @@ Every claim, its number and its small print: [CLAIMS.md](CLAIMS.md).
 - `model/` — Wan 2.2 TI2V-5B (open weights) via diffusers; fp8 weight storage so it fits 16 GB
 - `lens/` — the model's prediction of the finished video at every step, and when the motion settles
 - `geometry/` — the curves, the fork between two runs
-- `hand/` — the same forest animated without a model: pompoms that pulse in place, creatures as cut-out puppets. The model won on the fox. The pompoms are mine.
+- `hand/` — the same forest animated without a model: pompoms that pulse in place, creatures as cut-out puppets. The model won on the fox. The hand won on the pompoms.
 - `steer/` — moving one creature with a direction in the residual stream instead of the prompt (in progress: the bat moves, and also dissolves)
 - `painting/` — the photo, the crop, the creatures' masks
 
