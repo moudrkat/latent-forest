@@ -1,0 +1,362 @@
+[
+ {
+  "step": 1,
+  "sigma": 1.0,
+  "commit_animals": 0.117,
+  "commit_bg": 0.208,
+  "AvsB_animals": 0.835,
+  "AvsB_bg": 0.835,
+  "energy_animals": 0.0221
+ },
+ {
+  "step": 2,
+  "sigma": 0.995,
+  "commit_animals": 0.129,
+  "commit_bg": 0.224,
+  "AvsB_animals": 0.802,
+  "AvsB_bg": 0.789,
+  "energy_animals": 0.017
+ },
+ {
+  "step": 3,
+  "sigma": 0.99,
+  "commit_animals": 0.187,
+  "commit_bg": 0.277,
+  "AvsB_animals": 0.808,
+  "AvsB_bg": 0.796,
+  "energy_animals": 0.0175
+ },
+ {
+  "step": 4,
+  "sigma": 0.984,
+  "commit_animals": 0.221,
+  "commit_bg": 0.299,
+  "AvsB_animals": 0.804,
+  "AvsB_bg": 0.797,
+  "energy_animals": 0.0189
+ },
+ {
+  "step": 5,
+  "sigma": 0.978,
+  "commit_animals": 0.255,
+  "commit_bg": 0.328,
+  "AvsB_animals": 0.806,
+  "AvsB_bg": 0.781,
+  "energy_animals": 0.0204
+ },
+ {
+  "step": 6,
+  "sigma": 0.972,
+  "commit_animals": 0.284,
+  "commit_bg": 0.347,
+  "AvsB_animals": 0.804,
+  "AvsB_bg": 0.764,
+  "energy_animals": 0.0224
+ },
+ {
+  "step": 7,
+  "sigma": 0.966,
+  "commit_animals": 0.296,
+  "commit_bg": 0.36,
+  "AvsB_animals": 0.792,
+  "AvsB_bg": 0.76,
+  "energy_animals": 0.0217
+ },
+ {
+  "step": 8,
+  "sigma": 0.959,
+  "commit_animals": 0.319,
+  "commit_bg": 0.375,
+  "AvsB_animals": 0.787,
+  "AvsB_bg": 0.756,
+  "energy_animals": 0.0223
+ },
+ {
+  "step": 9,
+  "sigma": 0.952,
+  "commit_animals": 0.347,
+  "commit_bg": 0.387,
+  "AvsB_animals": 0.761,
+  "AvsB_bg": 0.757,
+  "energy_animals": 0.0224
+ },
+ {
+  "step": 10,
+  "sigma": 0.945,
+  "commit_animals": 0.369,
+  "commit_bg": 0.403,
+  "AvsB_animals": 0.702,
+  "AvsB_bg": 0.752,
+  "energy_animals": 0.0242
+ },
+ {
+  "step": 11,
+  "sigma": 0.938,
+  "commit_animals": 0.401,
+  "commit_bg": 0.418,
+  "AvsB_animals": 0.679,
+  "AvsB_bg": 0.734,
+  "energy_animals": 0.0252
+ },
+ {
+  "step": 12,
+  "sigma": 0.93,
+  "commit_animals": 0.446,
+  "commit_bg": 0.44,
+  "AvsB_animals": 0.651,
+  "AvsB_bg": 0.702,
+  "energy_animals": 0.0301
+ },
+ {
+  "step": 13,
+  "sigma": 0.921,
+  "commit_animals": 0.486,
+  "commit_bg": 0.463,
+  "AvsB_animals": 0.631,
+  "AvsB_bg": 0.713,
+  "energy_animals": 0.0355
+ },
+ {
+  "step": 14,
+  "sigma": 0.912,
+  "commit_animals": 0.527,
+  "commit_bg": 0.485,
+  "AvsB_animals": 0.636,
+  "AvsB_bg": 0.728,
+  "energy_animals": 0.0406
+ },
+ {
+  "step": 15,
+  "sigma": 0.903,
+  "commit_animals": 0.556,
+  "commit_bg": 0.502,
+  "AvsB_animals": 0.616,
+  "AvsB_bg": 0.724,
+  "energy_animals": 0.0429
+ },
+ {
+  "step": 16,
+  "sigma": 0.893,
+  "commit_animals": 0.581,
+  "commit_bg": 0.525,
+  "AvsB_animals": 0.614,
+  "AvsB_bg": 0.729,
+  "energy_animals": 0.0445
+ },
+ {
+  "step": 17,
+  "sigma": 0.883,
+  "commit_animals": 0.593,
+  "commit_bg": 0.537,
+  "AvsB_animals": 0.596,
+  "AvsB_bg": 0.729,
+  "energy_animals": 0.0477
+ },
+ {
+  "step": 18,
+  "sigma": 0.871,
+  "commit_animals": 0.61,
+  "commit_bg": 0.552,
+  "AvsB_animals": 0.607,
+  "AvsB_bg": 0.732,
+  "energy_animals": 0.049
+ },
+ {
+  "step": 19,
+  "sigma": 0.86,
+  "commit_animals": 0.628,
+  "commit_bg": 0.561,
+  "AvsB_animals": 0.616,
+  "AvsB_bg": 0.726,
+  "energy_animals": 0.0509
+ },
+ {
+  "step": 20,
+  "sigma": 0.847,
+  "commit_animals": 0.648,
+  "commit_bg": 0.579,
+  "AvsB_animals": 0.619,
+  "AvsB_bg": 0.728,
+  "energy_animals": 0.0553
+ },
+ {
+  "step": 21,
+  "sigma": 0.834,
+  "commit_animals": 0.668,
+  "commit_bg": 0.59,
+  "AvsB_animals": 0.629,
+  "AvsB_bg": 0.733,
+  "energy_animals": 0.0579
+ },
+ {
+  "step": 22,
+  "sigma": 0.819,
+  "commit_animals": 0.682,
+  "commit_bg": 0.602,
+  "AvsB_animals": 0.63,
+  "AvsB_bg": 0.728,
+  "energy_animals": 0.0592
+ },
+ {
+  "step": 23,
+  "sigma": 0.804,
+  "commit_animals": 0.696,
+  "commit_bg": 0.618,
+  "AvsB_animals": 0.615,
+  "AvsB_bg": 0.725,
+  "energy_animals": 0.0611
+ },
+ {
+  "step": 24,
+  "sigma": 0.787,
+  "commit_animals": 0.715,
+  "commit_bg": 0.634,
+  "AvsB_animals": 0.599,
+  "AvsB_bg": 0.733,
+  "energy_animals": 0.0631
+ },
+ {
+  "step": 25,
+  "sigma": 0.77,
+  "commit_animals": 0.729,
+  "commit_bg": 0.647,
+  "AvsB_animals": 0.599,
+  "AvsB_bg": 0.734,
+  "energy_animals": 0.0632
+ },
+ {
+  "step": 26,
+  "sigma": 0.75,
+  "commit_animals": 0.748,
+  "commit_bg": 0.663,
+  "AvsB_animals": 0.603,
+  "AvsB_bg": 0.739,
+  "energy_animals": 0.0636
+ },
+ {
+  "step": 27,
+  "sigma": 0.73,
+  "commit_animals": 0.766,
+  "commit_bg": 0.683,
+  "AvsB_animals": 0.608,
+  "AvsB_bg": 0.739,
+  "energy_animals": 0.0654
+ },
+ {
+  "step": 28,
+  "sigma": 0.707,
+  "commit_animals": 0.784,
+  "commit_bg": 0.701,
+  "AvsB_animals": 0.614,
+  "AvsB_bg": 0.745,
+  "energy_animals": 0.0661
+ },
+ {
+  "step": 29,
+  "sigma": 0.683,
+  "commit_animals": 0.804,
+  "commit_bg": 0.722,
+  "AvsB_animals": 0.616,
+  "AvsB_bg": 0.752,
+  "energy_animals": 0.0673
+ },
+ {
+  "step": 30,
+  "sigma": 0.656,
+  "commit_animals": 0.819,
+  "commit_bg": 0.741,
+  "AvsB_animals": 0.615,
+  "AvsB_bg": 0.76,
+  "energy_animals": 0.0687
+ },
+ {
+  "step": 31,
+  "sigma": 0.626,
+  "commit_animals": 0.836,
+  "commit_bg": 0.762,
+  "AvsB_animals": 0.618,
+  "AvsB_bg": 0.769,
+  "energy_animals": 0.0702
+ },
+ {
+  "step": 32,
+  "sigma": 0.593,
+  "commit_animals": 0.854,
+  "commit_bg": 0.786,
+  "AvsB_animals": 0.624,
+  "AvsB_bg": 0.775,
+  "energy_animals": 0.0716
+ },
+ {
+  "step": 33,
+  "sigma": 0.557,
+  "commit_animals": 0.873,
+  "commit_bg": 0.809,
+  "AvsB_animals": 0.63,
+  "AvsB_bg": 0.784,
+  "energy_animals": 0.073
+ },
+ {
+  "step": 34,
+  "sigma": 0.516,
+  "commit_animals": 0.891,
+  "commit_bg": 0.833,
+  "AvsB_animals": 0.639,
+  "AvsB_bg": 0.794,
+  "energy_animals": 0.0755
+ },
+ {
+  "step": 35,
+  "sigma": 0.47,
+  "commit_animals": 0.91,
+  "commit_bg": 0.859,
+  "AvsB_animals": 0.65,
+  "AvsB_bg": 0.805,
+  "energy_animals": 0.0781
+ },
+ {
+  "step": 36,
+  "sigma": 0.419,
+  "commit_animals": 0.93,
+  "commit_bg": 0.886,
+  "AvsB_animals": 0.663,
+  "AvsB_bg": 0.817,
+  "energy_animals": 0.0812
+ },
+ {
+  "step": 37,
+  "sigma": 0.359,
+  "commit_animals": 0.947,
+  "commit_bg": 0.912,
+  "AvsB_animals": 0.678,
+  "AvsB_bg": 0.831,
+  "energy_animals": 0.0855
+ },
+ {
+  "step": 38,
+  "sigma": 0.291,
+  "commit_animals": 0.966,
+  "commit_bg": 0.938,
+  "AvsB_animals": 0.698,
+  "AvsB_bg": 0.848,
+  "energy_animals": 0.0909
+ },
+ {
+  "step": 39,
+  "sigma": 0.212,
+  "commit_animals": 0.986,
+  "commit_bg": 0.968,
+  "AvsB_animals": 0.723,
+  "AvsB_bg": 0.867,
+  "energy_animals": 0.0982
+ },
+ {
+  "step": 40,
+  "sigma": 0.118,
+  "commit_animals": 1.0,
+  "commit_bg": 1.0,
+  "AvsB_animals": 0.754,
+  "AvsB_bg": 0.888,
+  "energy_animals": 0.1091
+ }
+]
