@@ -15,11 +15,13 @@ body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 Inter, sy
 main { max-width:1760px; margin:0 auto; padding:40px 16px 64px; }
 h1 { font:600 clamp(28px,5vw,44px)/1.1 Fraunces, Georgia, serif; margin:0 0 10px; }
 .lede { color:var(--soft); max-width:46em; margin:0 0 28px; }
-.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; }
+.grid { display:grid; grid-template-columns:repeat(5,1fr); gap:12px; }
+@media (max-width:820px) { .grid { grid-template-columns:repeat(3,1fr); gap:8px; } figcaption { font-size:11px; } }
+@media (max-width:420px) { main { padding-top:24px; } .lede { font-size:15px; margin-bottom:16px; } }
 figure { margin:0; }
 canvas { width:100%; aspect-ratio:344/304; display:block; border-radius:6px; background:#0002; }
 figcaption { font-size:13px; color:var(--soft); margin-top:4px; }
-.ctrl { margin:28px 0 8px; display:flex; align-items:center; gap:16px; flex-wrap:wrap; }
+.ctrl { margin:20px 0 8px; display:flex; align-items:center; gap:16px; flex-wrap:wrap; position:sticky; bottom:0; background:var(--bg); padding:10px 0; z-index:2; }
 input[type=range] { flex:1; min-width:220px; accent-color:var(--fox); height:28px; }
 .step { font:600 22px Fraunces, Georgia, serif; min-width:7.5em; }
 details { margin-top:36px; border-top:1px solid var(--rule); padding-top:14px; color:var(--soft); font-size:14px; max-width:52em; }
