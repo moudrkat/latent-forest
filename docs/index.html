@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Five Foxes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root { --bg:#ece4d8; --ink:#2d2622; --soft:#6d625a; --fox:#c8553a; --rule:#d6cbbb; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#1d1a17; --ink:#efe6da; --soft:#b3a898; --fox:#e2714f; --rule:#3a332d; } }
+:root[data-theme="dark"] { --bg:#1d1a17; --ink:#efe6da; --soft:#b3a898; --fox:#e2714f; --rule:#3a332d; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 Inter, system-ui, sans-serif; }
+main { max-width:1760px; margin:0 auto; padding:40px 16px 64px; }
+h1 { font:600 clamp(28px,5vw,44px)/1.1 Fraunces, Georgia, serif; margin:0 0 10px; }
+.lede { color:var(--soft); max-width:46em; margin:0 0 28px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; }
+figure { margin:0; }
+canvas { width:100%; aspect-ratio:336/160; display:block; border-radius:6px; background:#0002; }
+figcaption { font-size:13px; color:var(--soft); margin-top:4px; }
+.ctrl { margin:28px 0 8px; display:flex; align-items:center; gap:16px; flex-wrap:wrap; }
+input[type=range] { flex:1; min-width:220px; accent-color:var(--fox); height:28px; }
+.step { font:600 22px Fraunces, Georgia, serif; min-width:7.5em; }
+details { margin-top:36px; border-top:1px solid var(--rule); padding-top:14px; color:var(--soft); font-size:14px; max-width:52em; }
+summary { cursor:pointer; color:var(--ink); }
+a { color:var(--fox); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Five foxes from one painting</h1>
+  <p class="lede">Five copies of the same photo, each changed so slightly you can't see it. Same model, same seed.
+  Drag the slider through the model's 40 steps and watch when they stop being the same fox.</p>
+
+  <div class="grid" id="grid"></div>
+
+  <div class="ctrl">
+    <span class="step" id="lab">step 1 of 40</span>
+    <input type="range" id="s" min="0" max="19" value="0" aria-label="denoising step">
+  </div>
+
+  <details>
+    <summary>What am I looking at?</summary>
+    <p>A video model (Wan 2.2 TI2V-5B, open weights) makes the whole five-second clip at once, starting from noise and cleaning it up in 40 steps.
+    At every step it already has a guess of the finished clip, <i>x̂₀ = xₜ − σ·v</i>. Each tile shows that guess for one copy of the photo,
+    cropped to the fox and its brown friend, at the step on the slider.</p>
+    <p>The five copies: resized directly; resized via 800×600; shifted by one pixel; ±1/255 noise; saved as JPEG.
+    In these runs the guesses part ways at steps 8–12, while the noise weight σ is still 0.93–0.96. With 30 or 60 steps the same pair parts at a different step, so "step 10" is not a constant of nature.</p>
+    <p>Small print: 640×480, 49 frames, guidance 5, weights stored in fp8. With guidance the guess is not exactly an average of possible clips; it is pushed toward the prompt.
+    Code, numbers and every claim: <a href="https://github.com/moudrkat/latent-forest">github.com/moudrkat/latent-forest</a>.</p>
+  </details>
+</main>
+<script>
+const RUNS = [["ref","resized directly"],["via800","resized via 800×600"],["shift1px","shifted one pixel"],["noise1","±1/255 noise"],["jpeg92","saved as JPEG"]];
+const STEPS = [1,2,4,6,7,8,9,10,11,12,13,14,16,18,20,24,28,32,36,40];
+const NF = 12, CW = 336, CH = 160, FPS = 8;
+const grid = document.getElementById("grid"), cvs = [];
+for (const [id, label] of RUNS) {
+  const f = document.createElement("figure"), c = document.createElement("canvas"), cap = document.createElement("figcaption");
+  c.width = CW; c.height = CH; cap.textContent = label; f.append(c, cap); grid.append(f); cvs.push(c.getContext("2d"));
+}
+const img = {};                                   // sprite strips: img[run][stepIndex]
+for (const [id] of RUNS) { img[id] = STEPS.map(s => { const i = new Image(); i.src = `sprites/${id}-${String(s).padStart(2,"0")}.jpg`; return i; }); }
+const slider = document.getElementById("s"), lab = document.getElementById("lab");
+let si = 0;
+slider.addEventListener("input", () => { si = +slider.value; lab.textContent = `step ${STEPS[si]} of 40`; });
+function draw(t) {
+  const k = Math.floor(t / 1000 * FPS) % NF;
+  RUNS.forEach(([id], j) => { const im = img[id][si]; if (im.complete && im.naturalWidth) cvs[j].drawImage(im, k * CW, 0, CW, CH, 0, 0, CW, CH); });
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+</body>
+</html>

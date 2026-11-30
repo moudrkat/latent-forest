@@ -22,6 +22,8 @@ $$\hat x_0 = x_t - \sigma v \;\approx\; \mathbb{E}[\,\text{video} \mid x_t,\ \te
 
 Every claim, its number and its small print: [CLAIMS.md](CLAIMS.md).
 
+**Five foxes from one painting** — drag one slider through the 40 steps: [moudrkat.github.io/latent-forest](https://moudrkat.github.io/latent-forest/)
+
 <details><summary>What is in here</summary>
 
 - `model/` — Wan 2.2 TI2V-5B (open weights) via diffusers; fp8 weight storage so it fits 16 GB
