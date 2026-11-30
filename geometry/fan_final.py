@@ -67,8 +67,8 @@ im = Image.fromarray(base[..., ::-1]); dr = ImageDraw.Draw(im)
 Fd = "/usr/share/fonts/truetype/dejavu/"
 eq = ImageFont.truetype(Fd + "DejaVuSerif.ttf", 30); sm = ImageFont.truetype(Fd + "DejaVuSans.ttf", 17)
 ink = (45, 38, 34)
-dr.text((PW // 2, 32), "x̂₀ = xₜ − σ·v  ≈  E[ video | xₜ ]", font=eq, fill=ink, anchor="mm")
-dr.text((PW // 2, 68), "each curve: the whole video as the model predicts it at one step, 1 → 40", font=sm, fill=ink, anchor="mm")
+dr.text((PW // 2, 28), "x̂₀ = xₜ − σ·v  ≈  E[ video | xₜ, painting, prompt ]", font=ImageFont.truetype(Fd + "DejaVuSerif.ttf", 25), fill=ink, anchor="mm")
+dr.text((PW // 2, 66), "each curve: the video the model predicts at one step, 1 → 40 (animals' region)", font=sm, fill=ink, anchor="mm")
 x0, x1, y0, y1 = 60, PW - 40, 615, 715
 dr.text((PW // 2, 590), "how far apart two almost identical runs are", font=sm, fill=ink, anchor="mm")
 dr.line([(x0, y1), (x1, y1)], fill=(110, 100, 95), width=1)
