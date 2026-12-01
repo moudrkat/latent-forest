@@ -1,0 +1,30 @@
+[
+ {
+  "tag": "random0-p32.6",
+  "bat_motion": 0.0058,
+  "animals_motion": 0.0077,
+  "bat_drift": 0.0274,
+  "push": 32.6
+ },
+ {
+  "tag": "random1-p32.6",
+  "bat_motion": 0.0056,
+  "animals_motion": 0.0077,
+  "bat_drift": 0.027,
+  "push": 32.6
+ },
+ {
+  "tag": "random2-p32.6",
+  "bat_motion": 0.0057,
+  "animals_motion": 0.0078,
+  "bat_drift": 0.0287,
+  "push": 32.6
+ },
+ {
+  "tag": "random0-p65.1",
+  "bat_motion": 0.0354,
+  "animals_motion": 0.0082,
+  "bat_drift": 0.1308,
+  "push": 65.1
+ }
+]

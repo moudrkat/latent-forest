@@ -1,0 +1,26 @@
+[
+ {
+  "tag": "bat-d15",
+  "bat_motion": 0.0269,
+  "animals_motion": 0.0078,
+  "bat_drift": 0.1038,
+  "dose": 15.0,
+  "push": 32.6
+ },
+ {
+  "tag": "bat-d30",
+  "bat_motion": 0.085,
+  "animals_motion": 0.008,
+  "bat_drift": 0.284,
+  "dose": 30.0,
+  "push": 65.1
+ },
+ {
+  "tag": "ortho-d15",
+  "bat_motion": 0.014,
+  "animals_motion": 0.0078,
+  "bat_drift": 0.071,
+  "dose": 15.0,
+  "push": 32.0
+ }
+]
