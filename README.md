@@ -17,7 +17,6 @@ $$\hat x_0 = x_t - \sigma v$$
 $x_t$ is what the model sees at step $t$ (the clip, buried in noise), $\sigma$ how much noise is left,
 $v$ the model's estimate of noise minus clip — so $\hat x_0$ is its guess of the finished clip.
 
-Every claim, its number and its small print: [CLAIMS.md](CLAIMS.md).
 
 **Three foxes from one painting** — drag one slider through the 40 steps: [moudrkat.github.io/latent-forest](https://moudrkat.github.io/latent-forest/)
 
