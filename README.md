@@ -6,9 +6,10 @@ of uncertain intentions and about a hundred and thirty pompoms.
 Then a 5-billion-parameter transformer on a gaming GPU made it move,
 and I watched how.
 
-![the forest and its path through latent space](geometry/fan-final-frame.png)
+![the forest and its path through latent space](docs/gif/latent-path.gif)
 
-**Each curve is the clip (the fox's part of it) as the model guesses it at one of its 40 steps.**
+**Each curve is the clip as the model guesses it at one of its 40 steps — measured where the fox and its friend are.**
+Each point is one moment of the clip; the axes are its two main directions of change (PCA).
 This model doesn't draw frame after frame: all five seconds are one block of noise, cleaned up 40 times.
 The first guesses barely move. Then the fox's path unfolds.
 
@@ -18,7 +19,13 @@ $x_t$ is what the model sees at step $t$ (the clip, buried in noise), $\sigma$ h
 $v$ the model's estimate of noise minus clip — so $\hat x_0$ is its guess of the finished clip.
 
 
-**Three foxes from one painting** — drag one slider through the 40 steps: [moudrkat.github.io/latent-forest](https://moudrkat.github.io/latent-forest/)
+## Three foxes from one painting
+
+Three copies of the same photo, changed so slightly you can't see it. Same model, same seed.
+
+![three foxes](docs/gif/three-foxes.gif)
+
+Drag the slider yourself: [moudrkat.github.io/latent-forest](https://moudrkat.github.io/latent-forest/)
 
 <details><summary>What is in here</summary>
 
