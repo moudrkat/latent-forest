@@ -19,6 +19,10 @@ $x_t$ is what the model sees at step $t$ (the clip, buried in noise), $\sigma$ h
 $v$ the model's estimate of noise minus clip — so $\hat x_0$ is its guess of the finished clip.
 
 
+## How to steer a painting
+
+Make the bat flap with a direction inside the model, not with words. Then ask the model where the animals are. → [how-to-steer-a-painting.md](how-to-steer-a-painting.md)
+
 ## Three foxes from one painting
 
 Three copies of the same photo, changed so slightly you can't see it. Same model, same seed.

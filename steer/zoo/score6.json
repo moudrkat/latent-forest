@@ -1,0 +1,192 @@
+[
+ {
+  "clip": "bat2-base",
+  "nahore": 0.003,
+  "motyl": 0.0055,
+  "oranzove": 0.0037,
+  "hnede": 0.0048,
+  "modre": 0.0057,
+  "had": 0.0042,
+  "cervene": 0.0054
+ },
+ {
+  "clip": "all-field-p12",
+  "nahore": 0.0234,
+  "motyl": 0.06,
+  "oranzove": 0.02,
+  "hnede": 0.0325,
+  "modre": 0.0276,
+  "had": 0.0286,
+  "cervene": 0.0341
+ },
+ {
+  "clip": "all-field-p20",
+  "nahore": 0.0372,
+  "motyl": 0.0878,
+  "oranzove": 0.0217,
+  "hnede": 0.054,
+  "modre": 0.0491,
+  "had": 0.0547,
+  "cervene": 0.0414
+ },
+ {
+  "clip": "all-random-p12",
+  "nahore": 0.003,
+  "motyl": 0.0057,
+  "oranzove": 0.0037,
+  "hnede": 0.0049,
+  "modre": 0.006,
+  "had": 0.0044,
+  "cervene": 0.0057
+ },
+ {
+  "clip": "all-random-p20",
+  "nahore": 0.0031,
+  "motyl": 0.0055,
+  "oranzove": 0.0037,
+  "hnede": 0.005,
+  "modre": 0.0058,
+  "had": 0.0045,
+  "cervene": 0.0056
+ },
+ {
+  "clip": "cervene-field-p12",
+  "nahore": 0.003,
+  "motyl": 0.0057,
+  "oranzove": 0.0039,
+  "hnede": 0.0049,
+  "modre": 0.0059,
+  "had": 0.0045,
+  "cervene": 0.0055
+ },
+ {
+  "clip": "cervene-field-p20",
+  "nahore": 0.003,
+  "motyl": 0.0057,
+  "oranzove": 0.0037,
+  "hnede": 0.005,
+  "modre": 0.006,
+  "had": 0.0125,
+  "cervene": 0.0325
+ },
+ {
+  "clip": "had-field-p12",
+  "nahore": 0.0031,
+  "motyl": 0.0057,
+  "oranzove": 0.0037,
+  "hnede": 0.0049,
+  "modre": 0.0058,
+  "had": 0.0043,
+  "cervene": 0.0056
+ },
+ {
+  "clip": "had-field-p20",
+  "nahore": 0.0032,
+  "motyl": 0.0056,
+  "oranzove": 0.0036,
+  "hnede": 0.0049,
+  "modre": 0.0059,
+  "had": 0.0213,
+  "cervene": 0.0063
+ },
+ {
+  "clip": "hnede-field-p12",
+  "nahore": 0.0029,
+  "motyl": 0.0052,
+  "oranzove": 0.0034,
+  "hnede": 0.0323,
+  "modre": 0.0052,
+  "had": 0.0044,
+  "cervene": 0.0054
+ },
+ {
+  "clip": "hnede-field-p20",
+  "nahore": 0.0029,
+  "motyl": 0.0047,
+  "oranzove": 0.0035,
+  "hnede": 0.0518,
+  "modre": 0.0082,
+  "had": 0.0059,
+  "cervene": 0.0083
+ },
+ {
+  "clip": "modre-field-p12",
+  "nahore": 0.0031,
+  "motyl": 0.0056,
+  "oranzove": 0.0037,
+  "hnede": 0.0048,
+  "modre": 0.006,
+  "had": 0.0044,
+  "cervene": 0.0057
+ },
+ {
+  "clip": "modre-field-p20",
+  "nahore": 0.0029,
+  "motyl": 0.0054,
+  "oranzove": 0.0038,
+  "hnede": 0.0047,
+  "modre": 0.0188,
+  "had": 0.0042,
+  "cervene": 0.0052
+ },
+ {
+  "clip": "motyl-field-p12",
+  "nahore": 0.0029,
+  "motyl": 0.0691,
+  "oranzove": 0.0036,
+  "hnede": 0.0046,
+  "modre": 0.0056,
+  "had": 0.0042,
+  "cervene": 0.0053
+ },
+ {
+  "clip": "motyl-field-p20",
+  "nahore": 0.0028,
+  "motyl": 0.0942,
+  "oranzove": 0.0034,
+  "hnede": 0.0046,
+  "modre": 0.0056,
+  "had": 0.0042,
+  "cervene": 0.005
+ },
+ {
+  "clip": "nahore-field-p12",
+  "nahore": 0.0253,
+  "motyl": 0.005,
+  "oranzove": 0.0037,
+  "hnede": 0.011,
+  "modre": 0.0056,
+  "had": 0.0042,
+  "cervene": 0.0051
+ },
+ {
+  "clip": "nahore-field-p20",
+  "nahore": 0.0395,
+  "motyl": 0.0046,
+  "oranzove": 0.0034,
+  "hnede": 0.0046,
+  "modre": 0.0052,
+  "had": 0.0047,
+  "cervene": 0.0066
+ },
+ {
+  "clip": "oranzove-field-p12",
+  "nahore": 0.0033,
+  "motyl": 0.0059,
+  "oranzove": 0.0082,
+  "hnede": 0.005,
+  "modre": 0.0059,
+  "had": 0.0047,
+  "cervene": 0.0056
+ },
+ {
+  "clip": "oranzove-field-p20",
+  "nahore": 0.0031,
+  "motyl": 0.0054,
+  "oranzove": 0.0139,
+  "hnede": 0.005,
+  "modre": 0.0057,
+  "had": 0.0042,
+  "cervene": 0.0052
+ }
+]
