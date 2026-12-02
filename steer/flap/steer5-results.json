@@ -1,0 +1,30 @@
+[
+ {
+  "tag": "flap-mean-p32.6",
+  "bat_motion": 0.075,
+  "animals_motion": 0.0078,
+  "bat_drift": 0.1657,
+  "push": 32.6
+ },
+ {
+  "tag": "flap-mean-p65.1",
+  "bat_motion": 0.0521,
+  "animals_motion": 0.0078,
+  "bat_drift": 0.1638,
+  "push": 65.1
+ },
+ {
+  "tag": "flap-field-p32.6",
+  "bat_motion": 0.0534,
+  "animals_motion": 0.008,
+  "bat_drift": 0.0985,
+  "push": 32.6
+ },
+ {
+  "tag": "flap-field-p65.1",
+  "bat_motion": 0.0667,
+  "animals_motion": 0.0077,
+  "bat_drift": 0.1496,
+  "push": 65.1
+ }
+]
