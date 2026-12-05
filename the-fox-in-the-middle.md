@@ -32,7 +32,7 @@ The model lives in a computer, on one graphics card, the kind people buy for gam
 
 ![the model](docs/steer/f-model.jpg)
 
-*Figure 3. The model, as I will draw it from now on: thirty gold layers on one graphics card.*
+*The model, as I will draw it from now on: thirty gold layers on one graphics card.*
 
 I gave it my painting and one short sentence, the prompt. And the painting moved.
 
@@ -64,7 +64,7 @@ And where is my painting, in there? The model cuts it into three hundred squares
 
 ![where my painting is](docs/steer/f-whereis.jpg)
 
-*Figure 4. My painting, the way the model holds it: 300 squares, 3,072 numbers each, about 2 MB on a card that holds 16 GB.*
+*Figure 3. My painting, the way the model holds it: 300 squares, 3,072 numbers each, about 2 MB on a card that holds 16 GB.*
 
 And in every layer, each of those squares asks the words of the prompt: *which of you is about me?* The grown-ups call this *cross-attention*.
 
@@ -72,7 +72,7 @@ If every square asks the words, I can turn it around: I can pick a word, and see
 
 ![the question every square asks](docs/steer/f-xattn.jpg)
 
-*Figure 4b. Every square asks the words. Turned around, one word gives a map. The map is still empty here.*
+*Figure 4. Every square asks the words. Turned around, one word gives a map. The map is still empty here.*
 
 ## IV. A square asks the words
 
@@ -156,7 +156,7 @@ This is what I found. In the middle of the model, the words find the animals. Th
 
 **I still do not know why she changed.** But now I know where to look: in the middle layers, where the words find her. That is a guess.
 
-The fox in the book says that a fox is only a fox like a hundred thousand other foxes, until someone tames it. Then it is unique in all the world.
+The little prince says that his fox was only a fox like a hundred thousand other foxes. Then he tamed it. Now it is unique in all the world.
 
 The model has tamed nothing. It has only seen a great many foxes.
 

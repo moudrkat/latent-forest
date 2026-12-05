@@ -10,7 +10,7 @@ W, H = 1200, 560; pw, ph = 372, 329; gap = 22; x0 = (W - 3 * pw - 2 * gap) // 2;
 labels = ["resized directly", "resized via 800×600", "shifted by one pixel"]
 for i, p in enumerate(src + [src[-1]] * 10):
     s = Image.open(p).convert("RGB"); im = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(im)
-    d.text((x0, 18), "Fig. 2 — one painting, three foxes", font=F(40), fill=INK)
+    d.text((x0, 18), "Fig. 2.  One painting, three foxes", font=F(40), fill=INK)
     d.text((x0 + 2, 70), "The same painting, changed too little to see. The model’s guess, step by step.", font=F(22, "Italic"), fill=MUT)
     for k, sx in enumerate((80, 636, 1192)):
         x = x0 + k * (pw + gap); im.paste(s.crop((sx, 113, sx + 520, 573)).resize((pw, ph), Image.LANCZOS), (x, y0)); d.rectangle([x, y0, x + pw - 1, y0 + ph - 1], outline=INK, width=1)

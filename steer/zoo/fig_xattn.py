@@ -6,7 +6,7 @@ BG, INK, MUT, FOX, GOLD, CARD = (246, 239, 223), (36, 50, 74), (125, 116, 102), 
 PANE = tuple(int(0.55 * g + 0.45 * b) for g, b in zip(GOLD, BG))
 F = lambda s, st="Regular": ImageFont.truetype(f"/usr/share/fonts/truetype/noto/NotoSerif-{st}.ttf", int(s * S))
 im = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(im)
-d.text((44 * S, 30 * S), "Fig. 4b — the question every square asks", font=F(54), fill=INK)
+d.text((44 * S, 30 * S), "Fig. 4.  The question every square asks", font=F(54), fill=INK)
 d.text((46 * S, 106 * S), "This happens in every layer. The grown-ups call it cross-attention.", font=F(31, "Italic"), fill=MUT)
 paint = Image.open("painting/les-final.jpg").convert("RGB")
 def grid(px, py, pw, lw):
