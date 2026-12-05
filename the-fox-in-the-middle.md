@@ -6,7 +6,7 @@
 
 ---
 
-> *A note before we start.* “Grown-ups love figures,” says *The Little Prince*. So in this story, the grown-ups are the readers who want numbers. There are numbers for them too. A warning: near the end, it turns unnecessarily poetic.
+> *A note before we start.* “Grown-ups love figures,” says *The Little Prince*. So in this story, the grown-ups are the readers who want numbers. There are numbers for them too.
 
 ## I. The painting that was only glue
 
@@ -159,20 +159,11 @@ Perhaps the fox and the wolf simply stand out? I asked once more, with no animal
 
 This is what I found. In the middle of the model, the words find the animals. They do not pick out the fox. Almost whatever I named, they went to her and to the wolf.
 
-**I still do not know why she changed.** But now I know where to look: in the middle layers, where the words find her. That is a guess.
-
 The fox in the book says that a fox is only a fox like a hundred thousand other foxes, until someone tames it. Then it is unique in all the world.
 
 The model has tamed nothing. It has only seen a great many foxes.
 
-The little prince did tame his fox. And then he left.
-
-"You become responsible, forever, for what you have tamed," the fox tells him as he goes.
-
-Sometimes I wonder about that.
-
-Who was really tamed: the fox, or the little prince?
-And who is actually the one leaving?
+**I still do not know why she changed.** But now I know where to look: in the middle layers, where the words find her. That is a guess.
 
 I have no figure for that.
 
