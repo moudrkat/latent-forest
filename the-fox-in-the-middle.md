@@ -167,13 +167,14 @@ The model has tamed nothing. It has only seen a great many foxes.
 
 The little prince did tame his fox. And then he left.
 
+"You become responsible, forever, for what you have tamed," the fox tells him as he goes.
+
 Sometimes I wonder about that.
 
-Do you really have to keep your fox?
-Who is the fox, in the end: the fox, or the one who tamed her?
+Who was really tamed: the fox, or the little prince?
 And who is actually the one leaving?
 
-I have **no** figure for that. :)
+I have no figure for that.
 
 *One painting. One graphics card. Code: github.com/moudrkat/latent-forest*
 
