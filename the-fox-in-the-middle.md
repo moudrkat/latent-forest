@@ -163,6 +163,8 @@ The fox in the book says that a fox is only a fox like a hundred thousand other 
 
 The model has tamed nothing. It has only seen a great many foxes.
 
+The little prince did tame his fox. And then he left.
+
 **I still do not know why she changed.** But now I know where to look: in the middle layers, where the words find her. That is a guess.
 
 I have no figure for that.
