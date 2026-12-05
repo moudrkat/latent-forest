@@ -54,7 +54,7 @@ So the fox was not in the paint. She was somewhere inside the model.
 
 "What is essential is invisible to the eye," says the fox in the book. Here, it is somewhere in five billion numbers.
 
-I decided to go and find her. **For some irrational reason, I very much wanted to know why she had changed.**
+I decided to go and find her. **For an irrational reason, I very much wanted to know why she had changed.**
 
 To find her, I had to know how the model looks at a picture.
 
