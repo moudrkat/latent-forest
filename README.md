@@ -19,9 +19,17 @@ $x_t$ is what the model sees at step $t$ (the clip, buried in noise), $\sigma$ h
 $v$ the model's estimate of noise minus clip — so $\hat x_0$ is its guess of the finished clip.
 
 
+## The fox in the middle
+
+I went looking for a fox inside the model. In layers 7 to 15, the words find the animals. They do not pick out the fox. → [the-fox-in-the-middle.md](the-fox-in-the-middle.md)
+
+![the animals of one painting, as a video model finds them](docs/steer/cover.jpg)
+
+![where the model looks for the word animals, layer by layer](docs/steer/f2-film.gif)
+
 ## How to steer a painting
 
-Make the bat flap with a direction inside the model, not with words. Then ask the model where the animals are. → [how-to-steer-a-painting.md](how-to-steer-a-painting.md)
+Make the bat flap with a direction inside the model, not with words. Then ask the model where the animals are. → [steer/](steer/README.md)
 
 ## Three foxes from one painting
 

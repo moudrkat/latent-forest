@@ -5,14 +5,14 @@ The goal: make the bat flap.
 
 ### 1. Ask nicely
 
-![still vs flap prompt](docs/steer/1-prompt.gif)
+![still vs flap prompt](../docs/steer/1-prompt.gif)
 
 Left: *"the bat hangs perfectly still"*. Right: *"the bat flaps its wings up and down"*.
 Same bat, both times. (Motion ≈ 0.006 in both.)
 
 ### 2. Show it instead
 
-![puppet](docs/steer/2-puppet.gif)
+![puppet](../docs/steer/2-puppet.gif)
 
 A puppet: wings rotated by hand in OpenCV. No model.
 
@@ -26,7 +26,7 @@ where h are the activations after block 15, on the bat's tokens, at denoising st
 
 ### 4. Push
 
-![random vs puppet push](docs/steer/3-steer.gif)
+![random vs puppet push](../docs/steer/3-steer.gif)
 
 The prompt for both: *"An enchanted forest."* Left: a random direction. Right: v. Same size, added only on the bat.
 
@@ -38,7 +38,7 @@ The prompt for both: *"An enchanted forest."* Left: a random direction. Right: v
 
 ### 5. It doesn't say "flap"
 
-![own vs bat direction on the butterfly](docs/steer/4-swap.gif)
+![own vs bat direction on the butterfly](../docs/steer/4-swap.gif)
 
 The butterfly. Left: pushed by its own puppet's direction. Right: by the **bat's**. Pompoms, both times.
 
@@ -49,7 +49,7 @@ v says *come alive*. The painting decides into what.
 
 So far I aimed the push with masks I drew by hand. Does the model know where the animals are?
 
-![probe](docs/steer/5-probe.jpg)
+![probe](../docs/steer/5-probe.jpg)
 
 A linear probe on the same activations, taught on three animals only (fox, bat, snake). Right: where it thinks the animals are.
 It finds the butterfly, the brown one and the red one, which it never saw.
@@ -65,7 +65,7 @@ Fox and the red one are easy anywhere, they are the only orange and red. The res
 
 ### 7. Let the model aim
 
-![whole painting vs aimed by the probe](docs/steer/6-aimed.gif)
+![whole painting vs aimed by the probe](../docs/steer/6-aimed.gif)
 
 Left: *come alive* on the whole painting. The whole painting comes alive, into fog.
 (Same at blocks 5 and 25: there is no single *animal, come alive* direction. Pushed everywhere, the forest moves as much as the animals.)
