@@ -167,6 +167,8 @@ Anyway, I have no figures for that.
 
 *For Antoine de Saint-Exupéry, and for his fox, who knew it first.*
 
+<!-- And for those who stay. -->
+
 ---
 
 ## For the grown-ups: how I counted
