@@ -6,7 +6,7 @@
 
 ---
 
-> *A note before we start.* “Grown-ups love figures,” says *The Little Prince*. So in this story, the grown-ups are the readers who want numbers. There are numbers for them too.
+> *A note before we start.* “Grown-ups love figures,” says *The Little Prince*. So in this story, the grown-ups are the readers who want numbers. There are numbers for them too. A warning: near the end, it turns unnecessarily poetic.
 
 ## I. The painting that was only glue
 
@@ -167,7 +167,7 @@ The little prince did tame his fox. And then he left.
 
 **I still do not know why she changed.** But now I know where to look: in the middle layers, where the words find her. That is a guess.
 
-I have no figure for that.
+There is something I have no figure for. That is why I am looking for the fox.
 
 *One painting. One graphics card. Code: github.com/moudrkat/latent-forest*
 
