@@ -16,7 +16,9 @@ Once, I began a painting of a forest, and I could not finish it.
 
 My children finished it for me. They gave it a fox, a wolf, a butterfly, a snake, a bat, a lizard on fire, and pompoms. A great many pompoms.
 
-![the painting](painting/les-final.jpg)
+![the painting](docs/steer/f-painting.jpg)
+
+*Figure 1. The painting.*
 
 I showed my masterpiece to the grown-ups.
 
@@ -32,13 +34,13 @@ The model lives in a computer, on one graphics card, the kind people buy for gam
 
 ![the model](docs/steer/f-model.jpg)
 
-*The model, as I will draw it from now on: thirty gold layers on one graphics card.*
+*Figure 2. The model, as I will draw it from now on: thirty gold layers on one graphics card.*
 
 I gave it my painting and one short sentence, the prompt. And the painting moved.
 
 ![the model makes the painting move](docs/steer/f0-alive.gif)
 
-*Figure 1. Wan 2.2 (open weights, 5B), given the painting and a short prompt. Five seconds. The fox moves.*
+*Figure 3. Wan 2.2 (open weights, 5B), given the painting and a short prompt. Five seconds. The fox moves.*
 
 Then I tried a small trick. I gave it the same painting again, shifted by a single pixel. No grown-up could ever see the difference. A different fox came out.
 
@@ -46,7 +48,7 @@ I had changed nothing you could see. The fox changed.
 
 ![three foxes](docs/steer/three-foxes-big.gif)
 
-*Figure 2. Three copies of the same painting: one resized directly, one resized in two steps, one shifted by one pixel. They look the same. Same model, same random start. As the model works, three different foxes appear.*
+*Figure 4. Three copies of the same painting: one resized directly, one resized in two steps, one shifted by one pixel. They look the same. Same model, same random start. As the model works, three different foxes appear.*
 
 So the fox was not in the paint. She was somewhere inside the model.
 
@@ -64,7 +66,7 @@ And where is my painting, in there? The model cuts it into three hundred squares
 
 ![where my painting is](docs/steer/f-whereis.jpg)
 
-*Figure 3. My painting, the way the model holds it: 300 squares, 3,072 numbers each, about 2 MB on a card that holds 16 GB.*
+*Figure 5. My painting, the way the model holds it: 300 squares, 3,072 numbers each, about 2 MB on a card that holds 16 GB.*
 
 And in every layer, each of those squares asks the words of the prompt: *which of you is about me?* The grown-ups call this *cross-attention*.
 
@@ -72,7 +74,7 @@ If every square asks the words, I can turn it around: I can pick a word, and see
 
 ![the question every square asks](docs/steer/f-xattn.jpg)
 
-*Figure 4. Every square asks the words. Turned around, one word gives a map. The map is still empty here.*
+*Figure 6. Every square asks the words. Turned around, one word gives a map. The map is still empty here.*
 
 ## IV. A square asks the words
 
@@ -82,7 +84,7 @@ I wrote the word *animals* into the prompt. Then I looked inside the model while
 
 ![a square asks the words](docs/steer/f-threads.jpg)
 
-*Figure 5. One square on the fox and one in the forest, each with threads to the words of the prompt. To “animals”, the thread from the fox is eight times thicker.*
+*Figure 7. One square on the fox and one in the forest, each with threads to the words of the prompt. To “animals”, the thread from the fox is eight times thicker.*
 
 A square on the fox asks about *animals* eight times more than a square in the forest does. For the other words, only a little more.
 
@@ -98,7 +100,7 @@ But that was one layer out of thirty. Perhaps the other layers see differently. 
 
 ![the word travels through the layers](docs/steer/f2-film.gif)
 
-*Figure 6. The map of "animals", layer 0 to layer 29. The animals are outlined. The number is how well the map finds them: 0.5 is a coin toss, 1 is perfect.*
+*Figure 8. The map of "animals", layer 0 to layer 29. The animals are outlined. The number is how well the map finds them: 0.5 is a coin toss, 1 is perfect.*
 
 In the first layers, the word is almost everywhere.
 From layer 7 to layer 15, it gathers on the animals.
@@ -116,7 +118,7 @@ I asked for each animal by name. I wrote all four names into the prompt.
 
 ![four names through the layers](docs/steer/f4-film.gif)
 
-*Figure 7. Four words, layer by layer. Each animal is outlined and named. Bright squares: where the model looks for the word.*
+*Figure 9. Four words, layer by layer. Each animal is outlined and named. Bright squares: where the model looks for the word.*
 
 *Fox*, I said. In the middle, it showed me the fox. And the wolf beside her. It is a wolf, brown, because the little painter had no grey.
 
@@ -138,7 +140,7 @@ The fox covers barely more than one square in a hundred. If a word did not care 
 
 ![where the model looks for each word](docs/steer/f5-fox-share.png)
 
-*Figure 8. Share of each word's attention on the fox (left) and on the wolf beside her (right), per layer. Dashed: the animal's share, by its size. Shaded: layers 7 to 15.*
+*Figure 10. Share of each word's attention on the fox (left) and on the wolf beside her (right), per layer. Dashed: the animal's share, by its size. Shaded: layers 7 to 15.*
 
 The sky gives her about her share. The sky has no opinion about foxes.
 
@@ -178,6 +180,6 @@ Anyway, I have no figures for that.
 
 ![equations](docs/steer/eq.png)
 
-*Figure 9. For the grown-ups who cannot resist an equation.*
+*Figure 11. For the grown-ups who cannot resist an equation.*
 
-> Cross-attention averaged over 24 heads, denoising steps 4–15 of 30, 12 latent frames, 3 noises. Pompoms counted as forest. “Eight times” is the average over the fox's 4 squares against all forest squares. Do the two just stand out? Partly: a control prompt with no animal words (forest, pompoms, trees, sky, leaves, glue) gives them 1.4–2.2× their size, mean over layers 7–15; the words *fox* and *bat* give 3.5–5.4×. *Butterfly* and *snake* give less (1.9–3.2×). With *bat* as the only animal in the prompt, it still gives the fox 2.7× and the wolf 3.7× their size, and the bat itself 1.5×. Sizes: fox 4 squares, wolf 5. The text encoder mixes the words of the prompt, so the token *bat* already carries the rest of the sentence: this shows where the model looks for the word, not what the model thinks a bat is. Words of several tokens: their tokens summed. The model's weights are stored in 8 bits, which is why five billion numbers fit in about 5 GB. Fig. 3a comes from a 40-step run; the measurements use 30 steps. Cross-attention shows where a square looks, not what the model stores or knows. All of this is observation: I read the attention, I did not intervene on it. In the films, each map is scaled to its own brightest square; the counts in Fig. 8 are not. Maps like these are known in image models (DAAM, Tang et al. 2022); this one is a video model, a painting it had never seen, layer by layer. 87 % of the attention goes to padding, the blank slots after a short prompt: a sink. One painting, one prompt.
+> Cross-attention averaged over 24 heads, denoising steps 4–15 of 30, 12 latent frames, 3 noises. Pompoms counted as forest. “Eight times” is the average over the fox's 4 squares against all forest squares. Do the two just stand out? Partly: a control prompt with no animal words (forest, pompoms, trees, sky, leaves, glue) gives them 1.4–2.2× their size, mean over layers 7–15; the words *fox* and *bat* give 3.5–5.4×. *Butterfly* and *snake* give less (1.9–3.2×). With *bat* as the only animal in the prompt, it still gives the fox 2.7× and the wolf 3.7× their size, and the bat itself 1.5×. Sizes: fox 4 squares, wolf 5. The text encoder mixes the words of the prompt, so the token *bat* already carries the rest of the sentence: this shows where the model looks for the word, not what the model thinks a bat is. Words of several tokens: their tokens summed. The model's weights are stored in 8 bits, which is why five billion numbers fit in about 5 GB. Cross-attention shows where a square looks, not what the model stores or knows. All of this is observation: I read the attention, I did not intervene on it. In the films, each map is scaled to its own brightest square; the counts in Fig. 10 are not. Maps like these are known in image models (DAAM, Tang et al. 2022); this one is a video model, a painting it had never seen, layer by layer. 87 % of the attention goes to padding, the blank slots after a short prompt: a sink. One painting, one prompt.

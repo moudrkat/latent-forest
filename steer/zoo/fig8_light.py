@@ -30,7 +30,7 @@ axs[0].set_ylabel("share of the word’s attention", color=MUT, fontsize=14, sty
 axs[0].text(18, 3.0, "dashed:\nthe animal’s share", fontsize=14, color=MUT, style="italic")
 from matplotlib.lines import Line2D
 fig.legend([Line2D([], [], color=col[w], lw=3) for w in ["fox", "bat", "sky"]], ["“fox”", "“bat”", "“sky”"], loc="upper right", bbox_to_anchor=(0.98, 0.86), ncol=3, frameon=False, fontsize=16)
-fig.text(0.03, 0.91, "Fig. 8.  Where the model looks for each word", fontsize=23, color=INK)
+fig.text(0.03, 0.91, "Fig. 10.  Where the model looks for each word", fontsize=23, color=INK)
 fig.text(0.03, 0.845, "Ask for the fox or the bat: the model looks at the fox and the wolf.", fontsize=15, color=MUT, style="italic")
 fig.savefig("docs/steer/f5-fox-share.png", dpi=160, facecolor=PAPER); plt.close(fig)
 print(out)

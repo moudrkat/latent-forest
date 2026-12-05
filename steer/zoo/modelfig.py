@@ -5,7 +5,7 @@ BG, INK, MUT, FOX, GOLD, CARD = (246, 239, 223), (36, 50, 74), (125, 116, 102), 
 PANE = tuple(int(0.55 * g + 0.45 * b) for g, b in zip(GOLD, BG))
 F = lambda s, st="Regular": ImageFont.truetype(f"/usr/share/fonts/truetype/noto/NotoSerif-{st}.ttf", int(s * S))
 im = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(im)
-d.text((44 * S, 30 * S), "The model", font=F(54), fill=INK)
+d.text((44 * S, 30 * S), "Fig. 2.  The model", font=F(54), fill=INK)
 d.text((46 * S, 106 * S), "Wan 2.2: five billion numbers in 30 layers, on one graphics card.", font=F(31, "Italic"), fill=MUT)
 gx, gy, gw, gh = 200 * S, 220 * S, 1200 * S, 470 * S
 d.rounded_rectangle([gx, gy, gx + gw, gy + gh], radius=22 * S, outline=INK, width=3 * S, fill=CARD)

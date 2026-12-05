@@ -24,7 +24,7 @@ paint_src = Image.open("painting/les-final.jpg").convert("RGB")
 fy, fx = 9, 11
 
 # ---------- Fig 4: where my painting is
-im, d = canvas("Fig. 3.  Where my painting is, inside the model", "640 × 480 pixels, cut into 20 × 15 squares. Each square: 3,072 numbers.")
+im, d = canvas("Fig. 5.  Where my painting is, inside the model", "640 × 480 pixels, cut into 20 × 15 squares. Each square: 3,072 numbers.")
 px, py, pw, ph = 44 * S, 220 * S, 720 * S, 540 * S; cs = pw / GW
 im.paste(paint_src.resize((pw, ph), Image.LANCZOS), (px, py))
 ov = Image.new("RGBA", im.size, (0, 0, 0, 0)); od = ImageDraw.Draw(ov)
@@ -69,7 +69,7 @@ im.resize((W // S, H // S), Image.LANCZOS).save("docs/steer/f-whereis.jpg", qual
 D = torch.load("steer/zoo/out/xattn-full13.pt"); FF = D["F"].numpy()
 WORDS = [("The", [46]), ("painted", [47]), ("animals", [48]), ("in", [49]), ("an", [50]), ("enchanted", [51, 52]), ("forest", [53])]
 val = {w: (FF[fox][:, ix].sum(1).mean() * 1000, FF[forest][:, ix].sum(1).mean() * 1000) for w, ix in WORDS}
-im, d = canvas("Fig. 5.  A square asks the words", "Thread thickness: how much a square asks about each word. Layer 13, measured.")
+im, d = canvas("Fig. 7.  A square asks the words", "Thread thickness: how much a square asks about each word. Layer 13, measured.")
 px, py, pw, ph = 44 * S, 230 * S, 800 * S, 600 * S; cs = pw / GW
 im.paste(paint_src.resize((pw, ph), Image.LANCZOS), (px, py))
 oy, ox = 4, 15

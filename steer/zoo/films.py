@@ -55,7 +55,7 @@ def tags(d, x, y, tw, items, size=19):            # name tags next to the outlin
 w, h = 640, 480; frames = []
 for b, s in interp([A[i] for i in range(30)]):
     im = Image.new("RGB", (w, h + 110), BG); d = ImageDraw.Draw(im)
-    d.text((20, 14), "Fig. 6.  Where the model looks for “animals”", font=F(22, ""), fill=INK)
+    d.text((20, 14), "Fig. 8.  Where the model looks for “animals”", font=F(22, ""), fill=INK)
     a = auc(A[b], animal, forest)
     d.text((20, 46), f"layer {b:2d}", font=F(19, ""), fill=FOX if 7 <= b <= 15 else MUT); d.text((150, 46), f"finds the animals: {a:.2f}", font=F(19, ""), fill=INK if a > 0.9 else MUT)
     im.paste(strip(b, w), (0, 72)); im.paste(tile(s, w, h, outline=fox, extra=animal & ~fox), (0, 108))
@@ -66,7 +66,7 @@ ws = [("fox", "oranzove"), ("bat", "nahore"), ("butterfly", "motyl"), ("snake", 
 seq = {k: interp([W[k][i] for i in range(30)]) for k, _ in ws}; frames = []
 for n in range(len(seq["fox"])):
     b = seq["fox"][n][0]; im = Image.new("RGB", (2 * tw + 12, 2 * th + 190), BG); d = ImageDraw.Draw(im)
-    d.text((16, 12), "Fig. 7.  Ask for an animal by name", font=F(22, ""), fill=INK)
+    d.text((16, 12), "Fig. 9.  Ask for an animal by name", font=F(22, ""), fill=INK)
     d.text((16, 44), f"layer {b:2d}", font=F(19, ""), fill=FOX if 7 <= b <= 15 else MUT)
     d.text((140, 46), "bright: where the model looks for the word", font=F(17, "i"), fill=MUT)
     im.paste(strip(b, 2 * tw + 12), (0, 72))

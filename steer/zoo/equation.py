@@ -11,7 +11,7 @@ rows = [
     (r"$\mathrm{AUC}^{(\ell)} \;=\; P(\, m_{\mathrm{animal}}^{(\ell)} > m_{\mathrm{forest}}^{(\ell)} \,)$", "$\\mathrm{AUC}^{(13)} = 0.998$"),
     (r"$s^{(\ell)}(w) \;=\; \frac{\sum_{i\,\in\,\mathrm{fox}} m_i^{(\ell)}(w)}{\sum_{i} m_i^{(\ell)}(w)}$", "$s^{(10)}(\\mathrm{bat}) = 11\\% \;>\; s^{(10)}(\\mathrm{fox}) = 8\\%$"),
 ]
-fig.text(0.05, 0.92, "Fig. 9.  For the grown-ups who cannot resist an equation", fontsize=16, color=INK, family="Noto Serif")
+fig.text(0.05, 0.92, "Fig. 11.  For the grown-ups who cannot resist an equation", fontsize=16, color=INK, family="Noto Serif")
 for n, (eq, note) in enumerate(rows):
     y = 0.74 - n * 0.19
     fig.text(0.07, y, eq, fontsize=21, color=INK, va="center")
