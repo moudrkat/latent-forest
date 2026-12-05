@@ -26,7 +26,7 @@ But I wanted to see the forest alive.
 
 ## II. The model in the computer
 
-So I showed it to a model, a program that makes videos.
+So I showed it to a model that makes videos.
 
 The model lives in a computer, on one graphics card, the kind people buy for games. The card has 16 gigabytes of memory. The model is five billion numbers. They fill about five of those gigabytes. It is called Wan.
 
@@ -119,8 +119,11 @@ I asked for each animal by name. I wrote all four names into the prompt.
 *Figure 7. Four words, layer by layer. Each animal is outlined and named. Bright squares: where the model looks for the word.*
 
 *Fox*, I said. In the middle, it showed me the fox. And the wolf beside her. It is a wolf, brown, because the little painter had no grey.
+
 *Bat*, I said. You know what it showed me? The fox, and the wolf.
+
 *Butterfly.* Mostly the same two. It found the butterfly only in layers 11 to 14.
+
 *Snake.* It never found the snake. To be fair, it does not look much like a snake. Then again, the grown-ups once looked at a snake that had swallowed an elephant, and saw a hat.
 
 The bat hangs in the top right corner. Even the word *bat* barely looked there.
@@ -157,7 +160,7 @@ The fox in the book says that a fox is only a fox like a hundred thousand other 
 
 The model has tamed nothing. It has only seen a great many foxes.
 
-You know what has crossed my mind more than once?
+You know what has crossed my mind more than once since I read the book as a kid?
 
 The little prince did tame his fox. And then he had to leave. The book shows the sadness of the one who stays. About the sadness of the one who leaves, it says nothing.
 
