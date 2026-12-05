@@ -20,7 +20,7 @@ My children finished it for me. They gave it a fox, a wolf, a butterfly, a snake
 
 I showed my masterpiece to the grown-ups.
 
-They said: *It is just a lot of glue.*
+You know what they said? *It is just a lot of glue.*
 
 But I wanted to see the forest alive.
 
@@ -32,7 +32,7 @@ The model lives in a computer, on one graphics card, the kind people buy for gam
 
 ![the model](docs/steer/f-model.jpg)
 
-*The model, as I will draw it from now on: thirty gold layers on one graphics card.*
+*Figure 3. The model, as I will draw it from now on: thirty gold layers on one graphics card.*
 
 I gave it my painting and one short sentence, the prompt. And the painting moved.
 
@@ -58,19 +58,9 @@ To find her, I had to know how the model looks at a picture.
 
 ## III. How the model works, drawn for the grown-ups
 
-A model like this does not paint a video. It starts from noise and cleans it away, a little at every step, until a video is left.
+Inside the model, a picture passes through thirty layers, one after another. Each layer does some arithmetic and changes the numbers a little. I left out the boring parts. There are a great many boring parts.
 
-![from noise to a video](docs/steer/f3a-steps.gif)
-
-*Figure 3a. The model's guess after each of 40 steps. It has my painting to go by, so even its first guess looks like it.*
-
-Here is one step, from the inside. The picture passes through thirty layers, one after another. Each layer does some arithmetic and changes the numbers a little. I left out the boring parts. There are a great many boring parts.
-
-![inside one step](docs/steer/f3b-layers.png)
-
-*Figure 3b. Inside one step, the picture passes through 30 layers. In every layer, the picture asks the words of the prompt.*
-
-And where is my painting, in there? The model shrinks it to 640 by 480 pixels and cuts it into squares: 20 across, 15 down. Each square becomes a list of 3,072 numbers. That is all my painting is inside the model. Three hundred lists of numbers on a graphics card, passed from layer to layer. The fox is four of them.
+And where is my painting, in there? The model cuts it into three hundred squares. Each square becomes a list of numbers. That is all my painting is inside the model. Three hundred lists of numbers on a graphics card, passed from layer to layer. The fox is four of them.
 
 ![where my painting is](docs/steer/f-whereis.jpg)
 
@@ -78,7 +68,7 @@ And where is my painting, in there? The model shrinks it to 640 by 480 pixels an
 
 And in every layer, each of those squares asks the words of the prompt: *which of you is about me?* The grown-ups call this *cross-attention*.
 
-And that gave me an idea. If every square asks the words, I can turn it around: I can pick a word, and see which squares ask about it. The model would draw me a map. And on it, I could look for the fox. Before I could ask why she changed, I had to find where the model looks for her.
+If every square asks the words, I can turn it around: I can pick a word, and see which squares ask about it. The model would draw me a map. And on it, I could look for the fox. Before I could ask why she changed, I had to find where the model looks for her.
 
 ![the question every square asks](docs/steer/f-xattn.jpg)
 
@@ -96,7 +86,7 @@ I wrote the word *animals* into the prompt. Then I looked inside the model while
 
 A square on the fox asks about *animals* eight times more than a square in the forest does. For the other words, only a little more.
 
-Even for *forest*. The forest square asks about it no more than the fox does. The forest does not know it is a forest.
+You know what I found interesting? The word *forest*. The forest square asks about it no more than the fox does. The forest does not know it is a forest.
 
 Nobody showed it which ones were animals. It had seen many animals before, in many videos. But never these ones, made of paint and glue by my children.
 
@@ -129,7 +119,7 @@ I asked for each animal by name. I wrote all four names into the prompt.
 *Figure 7. Four words, layer by layer. Each animal is outlined and named. Bright squares: where the model looks for the word.*
 
 *Fox*, I said. In the middle, it showed me the fox. And the wolf beside her. It is a wolf, brown, because the little painter had no grey.
-*Bat*, I said. The fox, and the wolf.
+*Bat*, I said. You know what it showed me? The fox, and the wolf.
 *Butterfly.* Mostly the same two. It found the butterfly only in layers 11 to 14.
 *Snake.* It never found the snake. To be fair, it does not look much like a snake. Then again, the grown-ups once looked at a snake that had swallowed an elephant, and saw a hat.
 
@@ -149,27 +139,31 @@ The fox covers barely more than one square in a hundred. If a word did not care 
 
 The sky gives her about her share. The sky has no opinion about foxes.
 
-At its highest, the word *fox* gives the fox six times her share. It gives the wolf even more. And the word *bat* gives the fox more than the word *fox* does.
+At its highest, the word *fox* gives the fox six times her share. It gives the wolf even more.
+
+You know what refuses to leave my mind? The word *bat* gives the fox more than the word *fox* does.
 
 I counted again. The bat is still winning.
 
-Perhaps the fox and the wolf simply stand out? I asked once more, with no animals in the prompt at all. Only the forest, the pompoms, the trees, the sky, the leaves. And the glue. Averaged over the middle layers, the two got one and a half to two times their share. The words *fox* and *bat*, averaged the same way, give them three to five times. So they stand out a little, and the words do the rest.
+Perhaps the fox and the wolf simply stand out? I asked once more, with no animals in the prompt at all. Only the forest, the pompoms, the trees, the sky, the leaves. And the glue. The two still got more than their share, but far less than the words *fox* and *bat* give them. So they stand out a little, and the words do the rest.
 
 ## VIII. What the fox knew
 
 This is what I found. In the middle of the model, the words find the animals. They do not pick out the fox. Almost whatever I named, they went to her and to the wolf.
 
+**I still do not know why she changed.** But now I know where to look: in the middle layers, where the words find her. That is a guess.
+
 The fox in the book says that a fox is only a fox like a hundred thousand other foxes, until someone tames it. Then it is unique in all the world.
 
 The model has tamed nothing. It has only seen a great many foxes.
 
-The little prince did tame his fox. And then he left.
+You know what has crossed my mind more than once?
 
-**I still do not know why she changed.** But now I know where to look: in the middle layers, where the words find her. That is a guess.
+The little prince did tame his fox. And then he had to leave. The book shows the sadness of the one who stays. About the sadness of the one who leaves, it says nothing.
 
-There is something I have no figure for. That is why I am looking for the fox.
+Anyway, I have no figures for that.
 
-*One painting. One graphics card. Code: github.com/moudrkat/latent-forest*
+*Code: github.com/moudrkat/latent-forest*
 
 *For Antoine de Saint-Exupéry, and for his fox, who knew it first.*
 
