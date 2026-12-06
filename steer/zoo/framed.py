@@ -7,7 +7,13 @@ F = lambda s: ImageFont.truetype("/usr/share/fonts/truetype/noto/NotoSerif-Regul
 W, pw = 1600, 1480; ph = pw * 3 // 4; top = 130
 im = Image.new("RGB", (W, top + ph + 60), BG); d = ImageDraw.Draw(im)
 d.text((44, 30), "Fig. 1.  The painting", font=F(54), fill=INK)
-im.paste(Image.open("painting/les-final.jpg").convert("RGB").resize((pw, ph), Image.LANCZOS), ((W - pw) // 2, top))
+import numpy as np, cv2                                                # soft, slightly uneven edge, like a wash on paper (as on the banner)
+paint = np.asarray(Image.open("painting/les-final.jpg").convert("RGB").resize((pw, ph), Image.LANCZOS), np.float32); rng = np.random.default_rng(3)
+m = np.zeros((ph, pw), np.float32); m[52:-52, 52:-52] = 1; m = cv2.GaussianBlur(m, (0, 0), 24)
+wob = cv2.GaussianBlur(rng.normal(0, 1, (ph, pw)).astype(np.float32), (0, 0), 34); wob /= np.abs(wob).max()
+m = np.clip((m + 0.22 * wob - 0.5) * 5 + 0.5, 0, 1)[..., None]; x0 = (W - pw) // 2
+base = np.asarray(im, np.float32).copy(); base[top:top + ph, x0:x0 + pw] = base[top:top + ph, x0:x0 + pw] * (1 - m) + paint * m
+im = Image.fromarray(base.clip(0, 255).astype(np.uint8))
 im.save("docs/steer/f-painting.jpg", quality=90); print("painting ok")
 # --- Fig. 3: the painting moves (GIF with a title strip)
 tmp = sys.argv[1] if len(sys.argv) > 1 else "/tmp/f0"; shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp + "/in"); os.makedirs(tmp + "/out")

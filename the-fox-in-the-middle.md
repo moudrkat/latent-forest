@@ -1,4 +1,4 @@
-![The Fox in the Middle](docs/steer/cover.jpg)
+![The Fox in the Middle](docs/steer/cover-squares.jpg)
 
 # The Fox in the Middle
 
