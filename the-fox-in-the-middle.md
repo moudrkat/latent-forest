@@ -26,7 +26,7 @@ You know what they said? *It is just a lot of glue.*
 
 But I wanted to see the forest alive.
 
-## II. The model in the computer
+## II. The fox changed
 
 So I showed it to a model that makes videos.
 
@@ -76,7 +76,7 @@ If every square asks the words, I can turn it around: I can pick a word, and see
 
 *Figure 6. Every square asks the words. Turned around, one word gives a map. The map is still empty here.*
 
-## IV. A square asks the words
+## IV. An easier word
 
 I did not ask for the fox yet. I started with an easier word. If the model could not find the animals, it would never find the fox.
 
@@ -110,7 +110,7 @@ Sometimes I wonder where the fox goes after that.
 
 So if the fox is anywhere I can find her, she is in the middle.
 
-## VI. Every name leads to the fox
+## VI. Almost every name leads to the fox
 
 In the middle, the word found the animals. But I had come for the fox. Could it tell which animal was which?
 
@@ -152,19 +152,23 @@ I counted again. The bat is still winning.
 
 Perhaps the fox and the wolf simply stand out? I asked once more, with no animals in the prompt at all. Only the forest, the pompoms, the trees, the sky, the leaves. And the glue. The two still got more than their share, but far less than the words *fox* and *bat* give them. So they stand out a little, and the words do the rest.
 
-## VIII. What the fox knew
+You would find some flaws in this method. I would tell you that I know about them. Or that I do not. But that is not important for this particular story. Every story has flaws.
 
-This is what I found. In the middle of the model, the words find the animals. They do not pick out the fox. Almost whatever I named, they went to her and to the wolf.
+## VIII. A hundred thousand foxes
+
+So this is what I found. In the middle of the model, the words find the animals. They do not pick out the fox. Almost whatever I named, they went to her and to the wolf.
 
 **I still do not know why she changed.** But now I know where to look: in the middle layers, where the words find her. That is a guess.
 
-The little prince says that his fox was only a fox like a hundred thousand other foxes. Then he tamed it. Now it is unique in all the world.
+The little prince says that his fox was only a fox like a hundred thousand other foxes. Then he tamed it.
+
+The little prince says that now the fox is unique in all the world.
 
 The model has tamed nothing. It has only seen a great many foxes.
 
 You know what has crossed my mind more than once since I read the book as a kid?
 
-The little prince had to leave the fox. The book shows the sadness of the one who stays. About the sadness of the one who leaves, it says nothing.
+The little prince had to leave the fox. And the story shows the sadness of the one who stays. About the sadness of the one who leaves, it says nothing.
 
 Anyway, I have no figures for that.
 
@@ -182,4 +186,4 @@ Anyway, I have no figures for that.
 
 *Figure 11. For the grown-ups who cannot resist an equation.*
 
-> Cross-attention averaged over 24 heads, denoising steps 4–15 of 30, 12 latent frames, 3 noises. Pompoms counted as forest. “Eight times” is the average over the fox's 4 squares against all forest squares. Do the two just stand out? Partly: a control prompt with no animal words (forest, pompoms, trees, sky, leaves, glue) gives them 1.4–2.2× their size, mean over layers 7–15; the words *fox* and *bat* give 3.5–5.4×. *Butterfly* and *snake* give less (1.9–3.2×). With *bat* as the only animal in the prompt, it still gives the fox 2.7× and the wolf 3.7× their size, and the bat itself 1.5×. Sizes: fox 4 squares, wolf 5. The text encoder mixes the words of the prompt, so the token *bat* already carries the rest of the sentence: this shows where the model looks for the word, not what the model thinks a bat is. Words of several tokens: their tokens summed. The model's weights are stored in 8 bits, which is why five billion numbers fit in about 5 GB. Cross-attention shows where a square looks, not what the model stores or knows. All of this is observation: I read the attention, I did not intervene on it. In the films, each map is scaled to its own brightest square; the counts in Fig. 10 are not. Maps like these are known in image models (DAAM, Tang et al. 2022); this one is a video model, a painting it had never seen, layer by layer. 87 % of the attention goes to padding, the blank slots after a short prompt: a sink. One painting, one prompt.
+> Cross-attention averaged over 24 heads, denoising steps 4–15 of 30, 12 latent frames, 3 noises. Pompoms counted as forest. A square counts as an animal's when the animal covers at least 40 % of it, so a little forest is counted with every animal. “Eight times” is the average over the fox's 4 squares against all forest squares. Do the two just stand out? Partly: a control prompt with no animal words (forest, pompoms, trees, sky, leaves, glue) gives them 1.4–2.2× their size, mean over layers 7–15; the words *fox* and *bat* give 3.5–5.4×. *Butterfly* and *snake* give less (1.9–3.2×). With *bat* as the only animal in the prompt, it still gives the fox 2.7× and the wolf 3.7× their size, and the bat itself 1.5×. Sizes: fox 4 squares, wolf 5. The text encoder mixes the words of the prompt, so the token *bat* already carries the rest of the sentence: this shows where the model looks for the word, not what the model thinks a bat is. Words of several tokens: their tokens summed. The model's weights are stored in 8 bits, which is why five billion numbers fit in about 5 GB. Cross-attention shows where a square looks, not what the model stores or knows. All of this is observation: I read the attention, I did not intervene on it. In the films, each map is scaled to its own brightest square; the counts in Fig. 10 are not. Maps like these are known in image models (DAAM, Tang et al. 2022); this one is a video model, a painting it had never seen, layer by layer. 87 % of the attention goes to padding, the blank slots after a short prompt: a sink. One painting, one prompt.
