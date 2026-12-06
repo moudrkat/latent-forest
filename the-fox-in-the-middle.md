@@ -6,7 +6,7 @@
 
 ---
 
-> *A note before we start.* “Grown-ups love figures,” says *The Little Prince*. So in this story, the grown-ups are the readers who want numbers. There are numbers for them too. A warning: near the end, it turns unnecessarily poetic.
+> *A note before we start.* This article is inspired by *The Little Prince*. “Grown-ups love figures,” says its narrator. So in this story, the grown-ups are the readers who want numbers. There are numbers for them too. A warning: near the end, it turns unnecessarily poetic.
 
 ## I. The painting that was only glue
 

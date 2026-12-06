@@ -19,9 +19,10 @@ im.save("docs/steer/f-painting.jpg", quality=90); print("painting ok")
 tmp = sys.argv[1] if len(sys.argv) > 1 else "/tmp/f0"; shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp + "/in"); os.makedirs(tmp + "/out")
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "docs/steer/f0-alive.mp4", "-vf", "fps=12,scale=480:-1:flags=lanczos", tmp + "/in/%04d.png"], check=True)
 for k, p in enumerate(sorted(glob.glob(tmp + "/in/*.png"))):
-    fr = Image.open(p).convert("RGB"); c = Image.new("RGB", (fr.width, fr.height + 44), BG); ImageDraw.Draw(c).text((14, 8), "Fig. 3.  The painting moves", font=F(20), fill=INK)
+    fr = Image.open(p).convert("RGB"); PAD = 26                                # paper all around, so the soft edge has something to sit on
+    c = Image.new("RGB", (fr.width + 2 * PAD, fr.height + 44 + PAD), BG); ImageDraw.Draw(c).text((PAD, 10), "Fig. 3.  The painting moves", font=F(20), fill=INK)
     ms = cv2.resize(m[..., 0], (fr.width, fr.height), interpolation=cv2.INTER_AREA)[..., None]          # the same soft edge as Fig. 1
     soft = np.asarray(fr, np.float32) * ms + np.array(BG, np.float32) * (1 - ms)
-    c.paste(Image.fromarray(soft.clip(0, 255).astype(np.uint8)), (0, 44)); c.save(f"{tmp}/out/{k:04d}.png")
+    c.paste(Image.fromarray(soft.clip(0, 255).astype(np.uint8)), (PAD, 44)); c.save(f"{tmp}/out/{k:04d}.png")
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", "12", "-i", tmp + "/out/%04d.png", "-vf", "split[a][b];[a]palettegen=max_colors=128[p];[b][p]paletteuse=dither=bayer:bayer_scale=4:diff_mode=rectangle", "docs/steer/f0-alive.gif"], check=True)
 shutil.copy("docs/steer/f0-alive.gif", "docs/steer/linkedin/f0-alive.gif"); print("alive ok", os.path.getsize("docs/steer/f0-alive.gif") // 1024, "KB")
