@@ -168,7 +168,7 @@ The model has tamed nothing. It has only seen a great many foxes.
 
 You know what has crossed my mind more than once since I read the book as a kid?
 
-The little prince had to leave the fox. And the story shows the sadness of the one who stays. About the sadness of the one who leaves, it says nothing.
+The little prince had to leave the fox. And in that moment, the story shows the sadness of the one who stays. About the sadness of the one who leaves, it says nothing.
 
 Anyway, I have no figures for that.
 
